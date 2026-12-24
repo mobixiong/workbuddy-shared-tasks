@@ -10,12 +10,11 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
+      # Pure cross-platform Node code. macOS is supported at runtime (uses os.homedir()),
+      # but excluded from push CI because this GitHub account has no macOS hosted runner quota.
       matrix:
-        os: [windows-latest, ubuntu-latest, macos-latest]
+        os: [windows-latest, ubuntu-latest]
         node: ["22", "24"]
-    # macOS hosted runners may not be assigned for this account (jobs queue 15m then cancel).
-    # Keep macOS in the matrix when capacity exists, without turning the overall badge red.
-    continue-on-error: ${{ matrix.os == 'macos-latest' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
