@@ -1,0 +1,17 @@
+{
+  "description": "Keep WorkBuddy local tasks shared across accounts (auto-heal after app upgrades)",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node --disable-warning=ExperimentalWarning \"${CODEBUDDY_PLUGIN_ROOT}/scripts/shared_tasks.mjs\" ensure --quiet",
+            "description": "Ensure cross-account task sharing triggers exist",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

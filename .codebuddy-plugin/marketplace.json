@@ -1,0 +1,16 @@
+{
+  "name": "mobixiong-plugins",
+  "description": "Community WorkBuddy / CodeBuddy plugins by mobixiong.",
+  "owner": {
+    "name": "mobixiong"
+  },
+  "plugins": [
+    {
+      "name": "workbuddy-shared-tasks",
+      "description": "让 WorkBuddy 左侧本地任务跨账号共享，切换账号后任务不再消失，新建任务自动共享。",
+      "description_en": "Share WorkBuddy local sidebar tasks across accounts on the same machine.",
+      "version": "1.0.0",
+      "source": "./plugins/workbuddy-shared-tasks"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "workbuddy-shared-tasks",
+  "version": "1.0.0",
+  "description": "Cross-account local task sharing for WorkBuddy AI / WorkBuddy (Skill + native plugin + CLI).",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --test",
+    "sync": "node scripts/sync-plugin.mjs",
+    "check": "node scripts/sync-plugin.mjs --check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mobixiong/workbuddy-shared-tasks.git"
+  },
+  "keywords": [
+    "workbuddy",
+    "workbuddy-ai",
+    "skills",
+    "plugin",
+    "multi-account",
+    "task-sharing"
+  ],
+  "author": "mobixiong",
+  "license": "MIT"
+}
