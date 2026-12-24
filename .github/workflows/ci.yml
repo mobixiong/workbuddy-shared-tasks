@@ -13,6 +13,9 @@ jobs:
       matrix:
         os: [windows-latest, ubuntu-latest, macos-latest]
         node: ["22", "24"]
+    # macOS hosted runners may not be assigned for this account (jobs queue 15m then cancel).
+    # Keep macOS in the matrix when capacity exists, without turning the overall badge red.
+    continue-on-error: ${{ matrix.os == 'macos-latest' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

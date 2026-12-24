@@ -1,6 +1,6 @@
 {
   "name": "workbuddy-shared-tasks",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "让 WorkBuddy 左侧本地任务跨账号共享：切号不换任务列表，新建任务自动共享，支持一键还原。",
   "description_en": "Share WorkBuddy local sidebar tasks across accounts on the same PC. Auto-backup, reversible, auto-healing.",
   "author": {

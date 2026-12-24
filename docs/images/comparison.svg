@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="1200" height="560" rx="20" fill="#f8fafc"/>
+
+  <text x="60" y="58" font-size="26" font-weight="700" fill="#0f172a">WorkBuddy 跨账号任务共享 · 前后对比（示意图）</text>
+  <text x="60" y="90" font-size="16" fill="#64748b">同一个 workbuddy.db，不复制任务、不生成副本，两个账号看到的是同一份实时列表</text>
+
+  <!-- Left panel: Before -->
+  <rect x="50" y="118" width="530" height="380" rx="16" fill="#ffffff" stroke="#e2e8f0" filter="url(#shadow)"/>
+  <rect x="50" y="118" width="530" height="54" rx="16" fill="#fef2f2"/>
+  <rect x="50" y="152" width="530" height="20" fill="#fef2f2"/>
+  <text x="76" y="152" font-size="19" font-weight="700" fill="#dc2626">✕  使用前：按 user_id 隔离，换号任务就“丢”</text>
+
+  <!-- Account A mini window -->
+  <rect x="74" y="190" width="228" height="286" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="74" y="190" width="228" height="34" rx="10" fill="#e2e8f0"/>
+  <circle cx="92" cy="207" r="5" fill="#f87171"/><circle cx="108" cy="207" r="5" fill="#fbbf24"/><circle cx="124" cy="207" r="5" fill="#34d399"/>
+  <text x="140" y="212" font-size="13" font-weight="600" fill="#334155">账号 A</text>
+  <text x="88" y="248" font-size="12" fill="#94a3b8">左侧任务</text>
+  <rect x="86" y="258" width="204" height="34" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="98" y="280" font-size="13" fill="#1e293b">写周报方案</text>
+  <rect x="86" y="298" width="204" height="34" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="98" y="320" font-size="13" fill="#1e293b">重构支付模块</text>
+  <rect x="86" y="338" width="204" height="34" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="98" y="360" font-size="13" fill="#1e293b">竞品调研笔记</text>
+  <rect x="86" y="390" width="204" height="64" rx="6" fill="#fff7ed" stroke="#fed7aa" stroke-dasharray="4 3"/>
+  <text x="96" y="414" font-size="12" fill="#c2410c">账号 B 的任务被隐藏</text>
+  <text x="96" y="434" font-size="12" fill="#c2410c">（以为数据丢了）</text>
+
+  <!-- Account B mini window -->
+  <rect x="326" y="190" width="228" height="286" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="326" y="190" width="228" height="34" rx="10" fill="#e2e8f0"/>
+  <circle cx="344" cy="207" r="5" fill="#f87171"/><circle cx="360" cy="207" r="5" fill="#fbbf24"/><circle cx="376" cy="207" r="5" fill="#34d399"/>
+  <text x="392" y="212" font-size="13" font-weight="600" fill="#334155">账号 B（切换后）</text>
+  <text x="340" y="248" font-size="12" fill="#94a3b8">左侧任务</text>
+  <rect x="338" y="258" width="204" height="34" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="350" y="280" font-size="13" fill="#1e293b">修 CI 构建报错</text>
+  <rect x="338" y="298" width="204" height="34" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="350" y="320" font-size="13" fill="#1e293b">写客户邮件</text>
+  <rect x="338" y="346" width="204" height="108" rx="6" fill="#fff7ed" stroke="#fed7aa" stroke-dasharray="4 3"/>
+  <text x="348" y="378" font-size="12" fill="#c2410c">账号 A 的 3 个任务不见了</text>
+  <text x="348" y="402" font-size="12" fill="#c2410c">想继续干活还得切回去</text>
+
+  <!-- Arrow -->
+  <circle cx="600" cy="308" r="26" fill="#2563eb"/>
+  <path d="M588 308 H612 M605 301 L612 308 L605 315" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right panel: After -->
+  <rect x="620" y="118" width="530" height="380" rx="16" fill="#ffffff" stroke="#bfdbfe" filter="url(#shadow)"/>
+  <rect x="620" y="118" width="530" height="54" rx="16" fill="#eff6ff"/>
+  <rect x="620" y="152" width="530" height="20" fill="#eff6ff"/>
+  <text x="646" y="152" font-size="19" font-weight="700" fill="#1d4ed8">✓  使用后：所有账号共享同一份实时任务列表</text>
+
+  <!-- Account A after -->
+  <rect x="644" y="190" width="228" height="286" rx="10" fill="#f8fafc" stroke="#bfdbfe"/>
+  <rect x="644" y="190" width="228" height="34" rx="10" fill="#dbeafe"/>
+  <circle cx="662" cy="207" r="5" fill="#f87171"/><circle cx="678" cy="207" r="5" fill="#fbbf24"/><circle cx="694" cy="207" r="5" fill="#34d399"/>
+  <text x="710" y="212" font-size="13" font-weight="600" fill="#1e3a8a">账号 A</text>
+  <text x="658" y="248" font-size="12" fill="#3b82f6">左侧任务（5 个全在）</text>
+  <g font-size="13" fill="#1e293b">
+    <rect x="656" y="258" width="204" height="32" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="668" y="279">写周报方案</text><text x="844" y="279" fill="#16a34a">✓</text>
+    <rect x="656" y="296" width="204" height="32" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="668" y="317">重构支付模块</text><text x="844" y="317" fill="#16a34a">✓</text>
+    <rect x="656" y="334" width="204" height="32" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="668" y="355">竞品调研笔记</text><text x="844" y="355" fill="#16a34a">✓</text>
+    <rect x="656" y="372" width="204" height="32" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/><text x="668" y="393">修 CI 构建报错</text><text x="844" y="393" fill="#16a34a">✓</text>
+    <rect x="656" y="410" width="204" height="32" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/><text x="668" y="431">写客户邮件</text><text x="844" y="431" fill="#16a34a">✓</text>
+  </g>
+
+  <!-- Account B after -->
+  <rect x="896" y="190" width="228" height="286" rx="10" fill="#f8fafc" stroke="#bfdbfe"/>
+  <rect x="896" y="190" width="228" height="34" rx="10" fill="#dbeafe"/>
+  <circle cx="914" cy="207" r="5" fill="#f87171"/><circle cx="930" cy="207" r="5" fill="#fbbf24"/><circle cx="946" cy="207" r="5" fill="#34d399"/>
+  <text x="962" y="212" font-size="13" font-weight="600" fill="#1e3a8a">账号 B（切换后）</text>
+  <text x="910" y="248" font-size="12" fill="#3b82f6">左侧任务（同一份 5 个）</text>
+  <g font-size="13" fill="#1e293b">
+    <rect x="908" y="258" width="204" height="32" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="920" y="279">写周报方案</text><text x="1096" y="279" fill="#16a34a">✓</text>
+    <rect x="908" y="296" width="204" height="32" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="920" y="317">重构支付模块</text><text x="1096" y="317" fill="#16a34a">✓</text>
+    <rect x="908" y="334" width="204" height="32" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="920" y="355">竞品调研笔记</text><text x="1096" y="355" fill="#16a34a">✓</text>
+    <rect x="908" y="372" width="204" height="32" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="920" y="393">修 CI 构建报错</text><text x="1096" y="393" fill="#16a34a">✓</text>
+    <rect x="908" y="410" width="204" height="32" rx="6" fill="#ffffff" stroke="#e2e8f0"/><text x="920" y="431">写客户邮件</text><text x="1096" y="431" fill="#16a34a">✓</text>
+  </g>
+
+  <text x="60" y="534" font-size="14" fill="#64748b">新建任务自动共享 · 修改前自动在线备份 · 支持 uninstall 精确还原原始归属 · 不触碰云端会话与自动化</text>
+</svg>

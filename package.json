@@ -1,6 +1,6 @@
 {
   "name": "workbuddy-shared-tasks",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Cross-account local task sharing for WorkBuddy AI / WorkBuddy (Skill + native plugin + CLI).",
   "type": "module",
   "engines": {

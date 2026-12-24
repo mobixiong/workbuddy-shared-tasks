@@ -1,6 +1,14 @@
 # WorkBuddy Shared Tasks (workbuddy-shared-tasks)
 
+[![CI](https://github.com/mobixiong/workbuddy-shared-tasks/actions/workflows/ci.yml/badge.svg)](https://github.com/mobixiong/workbuddy-shared-tasks/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/mobixiong/workbuddy-shared-tasks)](https://github.com/mobixiong/workbuddy-shared-tasks/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Share the **left sidebar local tasks** across all accounts on the same PC in WorkBuddy AI / WorkBuddy. Switch accounts freely — the local task list stays identical, and newly created tasks are shared automatically.
+
+![Before vs After comparison](docs/images/comparison.svg)
+
+No git? Download the prebuilt Skill zip and unzip into `~/.workbuddy-ai/skills/`: **[workbuddy-shared-tasks-skill.zip](https://github.com/mobixiong/workbuddy-shared-tasks/releases/latest/download/workbuddy-shared-tasks-skill.zip)**.
 
 [简体中文](README.md) · English
 

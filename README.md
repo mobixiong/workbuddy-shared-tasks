@@ -1,8 +1,21 @@
 # WorkBuddy 跨账号任务共享（workbuddy-shared-tasks）
 
+[![CI](https://github.com/mobixiong/workbuddy-shared-tasks/actions/workflows/ci.yml/badge.svg)](https://github.com/mobixiong/workbuddy-shared-tasks/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/mobixiong/workbuddy-shared-tasks)](https://github.com/mobixiong/workbuddy-shared-tasks/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Node >= 22.5](https://img.shields.io/badge/Node-%3E%3D22.5-brightgreen)](https://nodejs.org/)
+
 > 让 WorkBuddy / WorkBuddy AI 左侧的任务列表**不再随账号切换而变化**：同一台电脑上，不管登录哪个账号，看到的都是同一份本地任务；新建的任务也会自动共享。
 
 简体中文 · [English](README.en.md)
+
+![使用前 vs 使用后对比示意图](docs/images/comparison.svg)
+
+**你可能正在搜这些问题，都是本工具要解决的：**
+- “WorkBuddy 切换账号后左侧任务不见了 / 历史任务消失”
+- “怎么让多个账号共享任务、多账号任务互通显示？”
+- “不想把另一个账号的任务复制过来生成一堆副本，只想看同一份”
+- “换号以后新建的任务也想两边都能看到”
 
 ---
 
@@ -47,6 +60,9 @@ WorkBuddy 把本机任务存在 `~/.workbuddy-ai/workbuddy.db`（部分国内版
 ## 安装与使用
 
 环境要求：**Node.js >= 22.5**（自带内置模块 `node:sqlite`，无需 npm install 任何依赖）。WorkBuddy 自带和主流的 Node 22/24 均满足。
+
+> **不想敲命令 / 没有 git？** 直接从 Release 下载打包好的独立 Skill 压缩包（解压到技能目录即可，内附 `SKILL.md` 和脚本）：
+> **[⬇️ 下载最新版 workbuddy-shared-tasks-skill.zip](https://github.com/mobixiong/workbuddy-shared-tasks/releases/latest/download/workbuddy-shared-tasks-skill.zip)**，解压到 `~/.workbuddy-ai/skills/` 目录（得到 `~/.workbuddy-ai/skills/workbuddy-shared-tasks/`），重启 WorkBuddy 后对它说“开启跨账号任务共享”即可。
 
 ### 方式一：作为原生插件安装（推荐）
 

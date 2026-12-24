@@ -28,7 +28,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { DatabaseSync, backup } from 'node:sqlite';
 
-export const TOOL_VERSION = '1.0.0';
+export const TOOL_VERSION = '1.0.1';
 export const STATE_FILENAME = 'workbuddy-shared-tasks.state.json';
 export const BACKUP_ROOT_DIRNAME = 'backup-shared-tasks';
 export const TRIGGER_NAMES = ['wb_shared_tasks_insert', 'wb_shared_tasks_update'];
